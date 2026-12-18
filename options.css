@@ -1,0 +1,49 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: #f6f7fb; color: #1f2430; padding: 26px 18px;
+}
+.wrap { max-width: 640px; margin: 0 auto; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.logo { width: 42px; height: 42px; }
+h1 { font-size: 18px; font-weight: 650; }
+header p { font-size: 12px; color: #8a90a0; margin-top: 4px; }
+
+.card {
+  background: #fff; border: 1px solid #e8eaf0; border-radius: 11px;
+  padding: 18px; margin-bottom: 14px;
+}
+h2 { font-size: 14px; font-weight: 650; margin-bottom: 8px; }
+.desc { font-size: 12px; color: #7a8090; line-height: 1.7; margin-bottom: 14px; }
+.row { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.state { font-size: 12px; color: #5a6275; }
+
+.switch { position: relative; display: inline-block; width: 40px; height: 22px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute; inset: 0; background: #cbd2e0; border-radius: 22px;
+  cursor: pointer; transition: .2s;
+}
+.slider:before {
+  content: ""; position: absolute; width: 16px; height: 16px; left: 3px; top: 3px;
+  background: #fff; border-radius: 50%; transition: .2s;
+}
+.switch input:checked + .slider { background: #2563eb; }
+.switch input:checked + .slider:before { transform: translateX(18px); }
+
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { border: 0; border-radius: 8px; padding: 9px 16px; font-size: 12px; cursor: pointer; }
+.btn.primary { background: #2563eb; color: #fff; }
+.btn.primary:hover { background: #1d4fd7; }
+.btn.ghost { background: #f1f3f8; color: #5a6275; }
+.btn.ghost:hover { background: #e7eaf2; }
+.btn.danger { background: #fdecec; color: #c0392b; }
+.btn.danger:hover { background: #fbdada; }
+
+.colors { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #5a6275; }
+.swatch { width: 22px; height: 22px; border-radius: 5px; border: 1px solid #dfe3ec; display: inline-block; }
+.swatch.yellow { background: #fff2a8; }
+.swatch.green { background: #c9ecd0; }
+.hex { color: #a0a6b4; font-family: monospace; margin-right: 12px; }
+
+.msg { font-size: 12px; color: #18803f; min-height: 18px; margin-top: 8px; }

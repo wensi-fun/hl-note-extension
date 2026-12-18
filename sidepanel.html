@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>划线随手记</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <img src="icon48.png" alt="" class="logo">
+      <div class="brand">
+        <h1>划线随手记</h1>
+        <p class="page-title" id="pageTitle">读取当前页面…</p>
+      </div>
+      <a class="gear" href="options.html" target="_blank" title="设置">⚙</a>
+    </header>
+
+    <div class="quick">
+      <div class="quick-url" id="quickUrl">读取当前网址…</div>
+      <textarea id="quickNote" placeholder="随手记：对当前网页写一段笔记…（Ctrl+Enter 保存）"></textarea>
+      <div class="quick-actions">
+        <span class="quick-tip" id="quickTip">保存后追加到指定笔记文件</span>
+        <button id="quickSaveBtn" class="quick-save">保存</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <button id="openPageBtn" class="tb">打开原网页</button>
+      <button id="exportBtn" class="tb">导出 Markdown</button>
+    </div>
+
+    <div class="tip">
+      在左侧网页<b>划选文字</b> → 选笔触颜色 → 写笔记 → <b>Ctrl+S</b> / ✓ 保存；右键图片「选图为笔记」，右键页面「框选区域为笔记」。
+    </div>
+
+    <div id="list" class="list"></div>
+
+    <footer>
+      <span id="status"></span>
+    </footer>
+  </div>
+
+  <script src="markdown.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

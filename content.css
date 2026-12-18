@@ -1,0 +1,51 @@
+/* 划线随手记注入样式 */
+.hl-bar{
+  position:fixed;z-index:2147483646;display:flex;align-items:center;gap:6px;
+  background:#1f2430;color:#fff;padding:6px 8px;border-radius:10px;
+  box-shadow:0 6px 24px rgba(0,0,0,.28);
+  font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;
+}
+.hl-bar button{
+  border:0;background:#333a4a;color:#fff;border-radius:6px;padding:4px 8px;cursor:pointer;font-size:12px;
+}
+.hl-bar button:hover{background:#465068}
+.hl-swatch{width:18px;height:18px;border-radius:4px;border:2px solid transparent;cursor:pointer;padding:0}
+.hl-swatch.yellow{background:#fff2a8}
+.hl-swatch.green{background:#c9ecd0}
+.hl-swatch.active{border-color:#fff;box-shadow:0 0 0 2px #2563eb}
+.hl-sep{width:1px;height:18px;background:#4a5162}
+.hl-note{
+  position:fixed;z-index:2147483646;width:340px;max-width:calc(100vw - 24px);
+  background:#fff;color:#1f2430;border:1px solid #dfe3ec;border-radius:10px;
+  box-shadow:0 10px 32px rgba(0,0,0,.2);padding:10px;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;
+}
+.hl-note .hl-quote{
+  background:#f4f6fb;border-left:3px solid #f5c518;border-radius:4px;
+  padding:6px 8px;font-size:12px;line-height:1.5;color:#4a5162;
+  max-height:80px;overflow:auto;margin-bottom:8px;
+}
+.hl-note textarea{
+  width:100%;min-height:64px;resize:vertical;border:1px solid #dfe3ec;border-radius:6px;
+  padding:7px 8px;font-size:12px;font-family:inherit;line-height:1.5;
+}
+.hl-note textarea:focus{outline:none;border-color:#2563eb}
+.hl-note .hl-actions{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.hl-note .hl-actions .right{display:flex;gap:6px}
+.hl-note button{border:0;border-radius:6px;padding:6px 12px;font-size:12px;cursor:pointer}
+.hl-ok{background:#2563eb;color:#fff}
+.hl-cancel{background:#f1f3f8;color:#5a6275}
+.hl-tip{font-size:10px;color:#9aa0ae}
+.hl-region-mask{
+  position:fixed;inset:0;z-index:2147483645;cursor:crosshair;
+  background:rgba(37,99,235,.06);
+}
+.hl-region-box{
+  position:absolute;border:2px dashed #2563eb;background:rgba(37,99,235,.12);
+  pointer-events:none;
+}
+.hl-region-hint{
+  position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:2147483646;
+  background:#1f2430;color:#fff;padding:8px 16px;border-radius:20px;font-size:12px;
+  box-shadow:0 4px 18px rgba(0,0,0,.25);
+}
